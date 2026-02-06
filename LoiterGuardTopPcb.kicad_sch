@@ -1,0 +1,188 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "d50cc1b8-573a-4d61-941d-4bb571e0e114")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 119.38 73.66) (xy 160.02 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f12abfc-60ba-4234-bedd-e5cd566a5a8b")
+	)
+	(wire
+		(pts
+			(xy 119.38 66.04) (xy 160.02 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a46724fc-c3ba-4ec8-88b9-9d64e59387c8")
+	)
+	(wire
+		(pts
+			(xy 119.38 69.85) (xy 160.02 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd9a9289-cbfd-4bb0-ac68-2d145312229a")
+	)
+	(sheet
+		(at 54.61 59.69)
+		(size 64.77 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "1272fb64-1d13-4e3f-8c70-567ad4bd4ec6")
+		(property "Sheetname" "LEDs"
+			(at 54.61 58.9784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "leds.kicad_sch"
+			(at 54.61 121.2346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED1" input
+			(at 119.38 66.04 0)
+			(uuid "69daf780-b299-4eb9-b33d-ecb4d2987c02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED2" input
+			(at 119.38 69.85 0)
+			(uuid "f7968dc6-3cad-4f62-af77-950609fa7a27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED3" input
+			(at 119.38 73.66 0)
+			(uuid "74d7236a-9204-41c4-bdb0-b94fefcd23ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "LoiterGuardTopPcb"
+				(path "/d50cc1b8-573a-4d61-941d-4bb571e0e114"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160.02 60.325)
+		(size 64.77 59.055)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "51815279-f341-4066-8aae-d9b4eb2f3177")
+		(property "Sheetname" "Connectors"
+			(at 160.02 59.6134 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "connectors.kicad_sch"
+			(at 160.02 119.9646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED1" output
+			(at 160.02 66.04 180)
+			(uuid "be5f7080-9095-45cd-902a-1b02296fdd2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED2" output
+			(at 160.02 69.85 180)
+			(uuid "471622e8-a086-4fe8-abe6-c17d18fd5697")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED3" output
+			(at 160.02 73.66 180)
+			(uuid "256cf58e-a0e7-4c8b-874c-acf300de42f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "LoiterGuardTopPcb"
+				(path "/d50cc1b8-573a-4d61-941d-4bb571e0e114"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
