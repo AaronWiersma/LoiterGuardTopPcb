@@ -100,7 +100,7 @@
 			)
 		)
 		(instances
-			(project "LoiterGuardTopPcb"
+			(project "TopPcbV2"
 				(path "/d50cc1b8-573a-4d61-941d-4bb571e0e114"
 					(page "2")
 				)
@@ -172,7 +172,7 @@
 			)
 		)
 		(instances
-			(project "LoiterGuardTopPcb"
+			(project "TopPcbV2"
 				(path "/d50cc1b8-573a-4d61-941d-4bb571e0e114"
 					(page "3")
 				)

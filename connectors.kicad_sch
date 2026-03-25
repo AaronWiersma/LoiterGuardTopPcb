@@ -4568,12 +4568,20 @@
 		(uuid "5248ec9e-b60b-4a41-b4e4-52d758b7f564")
 	)
 	(no_connect
+		(at 252.73 31.75)
+		(uuid "8ad1545c-4c70-4cf2-8b06-532ecd87f098")
+	)
+	(no_connect
 		(at 95.25 59.69)
 		(uuid "8b326bc9-a404-4515-a31c-b062963f9a6a")
 	)
 	(no_connect
 		(at 180.34 77.47)
 		(uuid "958b6bf2-9e70-4018-a46a-758243e74e4b")
+	)
+	(no_connect
+		(at 252.73 34.29)
+		(uuid "a06a8b61-0be0-4ae8-bca7-8bddba02f0f6")
 	)
 	(no_connect
 		(at 121.92 77.47)
@@ -7696,7 +7704,7 @@
 				)
 			)
 		)
-		(property "Footprint" "218-2LPSTR_CTS"
+		(property "Footprint" "218-2LPSTR:218-2LPSTR_CTS"
 			(at 251.46 146.05 0)
 			(effects
 				(font
@@ -8643,7 +8651,7 @@
 				)
 			)
 		)
-		(property "Footprint" "B16BPHSM4TBLFSN"
+		(property "Footprint" "B16B-PH-SM4-TB_LF__SN_:B16BPHSM4TBLFSN"
 			(at 248.92 126.67 0)
 			(effects
 				(font
